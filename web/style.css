@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --sombra-texto: 0 4px 4px rgba(0, 0, 0, 0.25); 
+    --sombra-button: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    --brilho-texto: 0 0 6px #FFF;
+    --brilho-button: 0 0 7px 0 #FFF;
+    --background-departamento: #1F2D4A;
+    --background-default: #011132;
+    --background-header: #DAB7A3;
+}
+
+*{
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+iframe {
+  border: none;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  border-radius: 20px;
+}
+
+.origem{/*Cor de fundo do Index (atrás dos iframes)*/
+    background-color:var( --background-default); 
+}
+
+/*Basics*/
+
+input[type="password"], input[type="text"]{/*padronização das caixas de textos*/
+    border-radius: 1rem;
+    color: var(--background-default);
+    font-style: bold;
+    
+}
+
+.produto input[type="text"]{ /*caixa de texto*/
+    border-radius: 1rem;
+    color: var(--background-default);
+    font-style: bold;
+    text-align: center;
+    border-style: none;
+    width: 3rem;
+}
+
+h2 {
+    font-size: 22px;
+    color: white;
+    text-shadow: 0 4px 4px rgba(0, 0, 0, 0.25);
+}
+
+li img { /*logo*/
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 10px;
+    box-shadow: var(--sombra-button);
+}
+
+button, input[type="submit"] {
+        /*fonte*/
+        color: white;
+        font-size: 22px;
+        font-weight: bold;
+        text-shadow: var(--sombra-texto);
+        /*fundo*/
+        background: #102650;
+        padding: 7px 28px;
+        border-radius: 20px;
+        box-shadow: var(--sombra-button);
+        border-style: none;
+        /*hover*/
+        transition: all 0.3s;
+        cursor: pointer;
+    }
+    
+button:hover, input[type="submit"]:hover {
+    text-shadow: var(--brilho-texto);
+    padding: 8px 32px;
+}
+
+/*iframes (cada divisão do site, no caso, 3)*/
+
+.header{/*Cabeçalho*/
+    background: #DAB7A3;
+        margin: 1.5rem;
+        width: auto;
+        height: auto;
+        display: flex;
+        justify-content: right;
+        align-items: center;
+}
+
+.header li{
+    list-style: none;
+    display: flex;
+    flex-direction: inline;
+    margin-left: 35%;
+}
+
+.principal{/*Parte direita do site*/
+    background-color: var(--background-default);
+    margin: 2rem;
+    color: white;
+}
+
+.departamento {/*parte esquerda do site*/
+    background-color: var(--background-departamento);
+    display: flex;
+    flex-direction: column;
+    list-style: none;
+    margin: 2rem;
+    gap: 2rem;
+}
+
+.departamento li {
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+
+/*Departamentos*/
+
+/*Cabelo*/
+.tabela{
+    display: grid;
+    grid-template-columns: repeat(3, 2fr); /*3 colunas e 2 linhas*/
+    gap: 2rem;
+}
+
+.produto {
+    background-color: var(--background-departamento);
+    border-radius: 2rem;
+    box-shadow: var(--sombra-button);
+    align-items: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+.produto img{
+    width: 10rem;
+    height: 10rem;
+    border-radius: 2rem;
+    box-shadow: var(--sombra-button);
+}
+
+
+
+
+
+
+
+
